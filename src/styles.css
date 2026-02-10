@@ -1,0 +1,16 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+.listItem {
+  text-align: left;
+  /* text-align: center; */
+}
+.folderIcon {
+  height: 20px;
+}
+
+.addIcon {
+  height: 15px;
+  marignleft: 5px;
+}
